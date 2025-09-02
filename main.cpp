@@ -112,7 +112,7 @@ Mixins and interfaces with default methods provide reusable behavior (methods) w
 
 3)  
 Java’s `default` methods in interfaces provide concrete implementations that implementing classes inherit without needing a base class. This mimics mixins by allowing shared behavior (e.g., `interface Printable { default void print() { ... } }`) while maintaining loose coupling, as classes can implement multiple interfaces.
-4) Discuss the trade-offs between using inheritance, composition, and mixin-like patterns for adding functionality to a class.  
+4) 
 Inheritance: Provides strong “is-a” relationships but can lead to tight coupling and the diamond problem. Best for hierarchical relationships.  
 Composition: Offers flexibility via “has-a” relationships, avoiding coupling but requiring more boilerplate. Ideal for modular designs.  
 Mixins: Enable reusable behavior without deep hierarchies, but in C++ (via multiple inheritance) can complicate design; Java’s interfaces with default methods are simpler but limited to stateless behavior. Composition and mixins are generally more flexible than inheritance.
@@ -134,7 +134,7 @@ Both define contracts with abstract methods (Java’s `interface`, C++’s pure 
 
  Async Operations
 
-2) What is the primary problem that asynchronous programming aims to solve, particularly in applications with I/O operations?  
+2) 
 Asynchronous programming prevents blocking the main thread during slow I/O operations (e.g., network requests, file access), allowing the program to remain responsive and perform other tasks while waiting for I/O completion.
 
 3)  
@@ -146,7 +146,7 @@ Java: `Future` (from `ExecutorService`) or `CompletableFuture` holds a result or
 C++: `std::future` holds the result of `std::async` or `std::promise`, accessed via `get()` (blocking). Both allow checking completion and retrieving results without polling, ensuring safe async handling.
 
 
-### 12 Exceptions
+  Exceptions
 
 2) 
 Try: Encloses code that might throw an exception.  
